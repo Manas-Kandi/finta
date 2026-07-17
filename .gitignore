@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.duckdb
+*.duckdb.wal
+.env
+
+# Raw and generated financial data is local state. Keep only placeholders/fixtures.
+data/raw/**
+data/staged/**
+data/normalized/**
+data/derived/**
+output/**
+companies/*/filings/**
+companies/*/financials/**
+companies/*/reports/**
+!data/**/.gitkeep
+!output/.gitkeep

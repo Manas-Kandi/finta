@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ingest SEC Filings"
+  short_description: "Retrieve and preserve authoritative SEC data"
+  default_prompt: "Use $ingest-sec to retrieve and preserve SEC filings and XBRL facts."

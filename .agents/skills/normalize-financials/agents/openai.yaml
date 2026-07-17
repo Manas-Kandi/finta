@@ -1,0 +1,4 @@
+interface:
+  display_name: "Normalize Financials"
+  short_description: "Map source facts into the canonical schema"
+  default_prompt: "Use $normalize-financials to create traceable normalized financial facts."

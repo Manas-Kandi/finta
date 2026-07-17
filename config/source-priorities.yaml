@@ -1,0 +1,8 @@
+priorities:
+  regulatory_filing: 100
+  company_ir: 90
+  government_data: 85
+  exchange_data: 80
+  licensed_market_data: 75
+  reputable_news: 60
+  secondary_summary: 40

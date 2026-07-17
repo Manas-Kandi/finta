@@ -1,0 +1,4 @@
+interface:
+  display_name: "Initialize Company"
+  short_description: "Create a source-linked company workspace"
+  default_prompt: "Use $initialize-company to initialize persistent coverage for a public company."

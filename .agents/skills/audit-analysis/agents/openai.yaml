@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit Financial Analysis"
+  short_description: "Verify provenance and financial consistency"
+  default_prompt: "Use $audit-analysis to verify provenance, reconciliation, and publication readiness."

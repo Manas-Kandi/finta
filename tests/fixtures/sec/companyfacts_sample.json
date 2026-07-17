@@ -1,0 +1,136 @@
+{
+  "cik": 1045810,
+  "entityName": "Example Semiconductor Corporation",
+  "facts": {
+    "us-gaap": {
+      "RevenueFromContractWithCustomerExcludingAssessedTax": {
+        "label": "Revenue",
+        "description": "Revenue from contracts with customers.",
+        "units": {
+          "USD": [
+            {
+              "start": "2024-01-01",
+              "end": "2024-12-31",
+              "val": 1000,
+              "accn": "0000000000-25-000001",
+              "fy": 2024,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2025-02-20",
+              "frame": "CY2024"
+            }
+          ]
+        }
+      },
+      "CostOfRevenue": {
+        "label": "Cost of Revenue",
+        "description": "Cost of revenue.",
+        "units": {
+          "USD": [
+            {
+              "start": "2024-01-01",
+              "end": "2024-12-31",
+              "val": 600,
+              "accn": "0000000000-25-000001",
+              "fy": 2024,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2025-02-20",
+              "frame": "CY2024"
+            }
+          ]
+        }
+      },
+      "GrossProfit": {
+        "label": "Gross Profit",
+        "description": "Revenue less cost of revenue.",
+        "units": {
+          "USD": [
+            {
+              "start": "2024-01-01",
+              "end": "2024-12-31",
+              "val": 400,
+              "accn": "0000000000-25-000001",
+              "fy": 2024,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2025-02-20",
+              "frame": "CY2024"
+            }
+          ]
+        }
+      },
+      "Assets": {
+        "label": "Assets",
+        "description": "Total assets.",
+        "units": {
+          "USD": [
+            {
+              "end": "2024-12-31",
+              "val": 2000,
+              "accn": "0000000000-25-000001",
+              "fy": 2024,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2025-02-20",
+              "frame": "CY2024Q4I"
+            }
+          ]
+        }
+      },
+      "Liabilities": {
+        "label": "Liabilities",
+        "description": "Total liabilities.",
+        "units": {
+          "USD": [
+            {
+              "end": "2024-12-31",
+              "val": 1200,
+              "accn": "0000000000-25-000001",
+              "fy": 2024,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2025-02-20",
+              "frame": "CY2024Q4I"
+            }
+          ]
+        }
+      },
+      "StockholdersEquity": {
+        "label": "Stockholders' Equity",
+        "description": "Total stockholders' equity.",
+        "units": {
+          "USD": [
+            {
+              "end": "2024-12-31",
+              "val": 800,
+              "accn": "0000000000-25-000001",
+              "fy": 2024,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2025-02-20",
+              "frame": "CY2024Q4I"
+            }
+          ]
+        }
+      },
+      "UnmappedExampleConcept": {
+        "label": "Example KPI",
+        "description": "A concept intentionally left unmapped.",
+        "units": {
+          "pure": [
+            {
+              "end": "2024-12-31",
+              "val": 42,
+              "accn": "0000000000-25-000001",
+              "fy": 2024,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2025-02-20"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

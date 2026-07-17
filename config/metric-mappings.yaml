@@ -1,0 +1,24 @@
+version: 1
+namespaces:
+  us-gaap:
+    RevenueFromContractWithCustomerExcludingAssessedTax: revenue
+    SalesRevenueNet: revenue
+    CostOfRevenue: cost_of_revenue
+    CostOfGoodsAndServicesSold: cost_of_revenue
+    GrossProfit: gross_profit
+    OperatingIncomeLoss: operating_income
+    NetIncomeLoss: net_income
+    EarningsPerShareDiluted: diluted_eps
+    WeightedAverageNumberOfDilutedSharesOutstanding: diluted_shares
+    CashAndCashEquivalentsAtCarryingValue: cash_and_cash_equivalents
+    AccountsReceivableNetCurrent: accounts_receivable
+    InventoryNet: inventory
+    Assets: total_assets
+    Liabilities: total_liabilities
+    StockholdersEquity: shareholders_equity
+    LongTermDebtCurrent: current_debt
+    LongTermDebtNoncurrent: long_term_debt
+    NetCashProvidedByUsedInOperatingActivities: operating_cash_flow
+    PaymentsToAcquirePropertyPlantAndEquipment: capital_expenditure
+    PaymentsForRepurchaseOfCommonStock: share_repurchases
+    PaymentsOfDividends: dividends_paid
